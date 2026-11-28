@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willkommen beim EffZeh Confianza | Home</title>
+<meta name="description" content="Eff Zeh Confianza: der eigenständige Fanclub der deutschen Fußball-Nationalmannschaft. Ein Fanclub, eine Haltung: Zuversicht statt Hetze, Miteinander statt Ausgrenzung.">
+<meta property="og:title" content="Eff Zeh Confianza">
+<meta property="og:description" content="Vielfältig. Tolerant. Leidenschaftlich. Ein Fanclub, eine Haltung.">
+<meta property="og:image" content="https://effzeh-confianza.de/img/hero.jpg">
+<link rel="icon" href="img/logo-footer.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/*
+VOICE: warm, bunt, klar; eine Fankurve mit Haltung
+IDEA: der Vielfalt-Schal, Farbe für Farbe als Bänder über die Seite
+PICTURE: Hero-Foto, Confianza-Pin, Chevron-Muster des Schals
+COLOUR and TYPE: Originalpalette (Salbei, Creme, fünf Kompassfarben), Arvo + Lato
+LAYOUT: Bänder in voller Breite mit Wellenübergängen, Inhalt bis 1180px
+*/
+:root{color-scheme:light;
+  --ink:#111827;--sage:#d2e4d2;--cream:#f2f0d9;--olive:#4d4b37;--rose:#f0b0b4;--peach:#eaa578;
+  --k1:#56a273;--k2:#e5b76c;--k3:#875d8e;--k4:#eea363;--k5:#0f4e8f;
+  --serif:"Arvo",Georgia,serif;--sans:"Lato",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 var(--sans);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--k5);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;margin:0 0 .6em;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3.sub{font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.35;margin:1.6em 0 .5em}
+p{margin:0 0 1em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
+.band{padding:clamp(48px,7vw,96px) 0;position:relative}
+.wave{display:block;width:100%;height:clamp(40px,6vw,90px)}
+/* Kopf */
+.top{background:var(--sage);display:flex;justify-content:center;padding:18px 0}
+.top img{width:112px}
+/* Hero */
+.hero{position:relative;color:#fff;background:#535346}
+.hero-bg{position:absolute;inset:0;background:url(img/hero.jpg) center/cover no-repeat}
+.hero-bg::after{content:"";position:absolute;inset:0;background:rgba(53,53,44,.55)}
+.hero .wrap{position:relative;padding-top:clamp(80px,12vw,170px);padding-bottom:clamp(110px,14vw,200px)}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:11ch;margin-bottom:.35em;line-height:1.08}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:36em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:.45em;min-height:46px;padding:10px 22px;border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:17px;box-shadow:0 2px 0 rgba(0,0,0,.12);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.hero .wave{position:absolute;left:0;right:0;bottom:-1px}
+/* Intro */
+.intro .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:start}
+.intro figure{margin:0;position:sticky;top:32px}
+.photo{border-radius:14px;overflow:hidden;box-shadow:0 14px 40px -18px rgba(40,40,20,.45)}
+/* Zuversicht */
+.sage{background:var(--sage)}
+.zuv .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.pattern{aspect-ratio:3/2;border-radius:14px;background:url(img/kompass-muster.jpg) left center/auto 100% repeat-x;position:relative;display:grid;place-items:center;box-shadow:0 14px 40px -18px rgba(40,40,20,.45)}
+.pattern blockquote{margin:0;background:#fff;border-radius:12px;padding:22px 26px;max-width:80%;font-family:var(--serif);font-size:clamp(19px,2vw,24px);line-height:1.3;text-align:center}
+/* Kompass */
+.k-head{position:relative;background:var(--cream);overflow:hidden}
+.k-head::before{content:"";position:absolute;inset:0;background:url(img/kompass-muster.jpg) center top/auto 100% repeat-x;opacity:.38}
+.k-head h2{position:relative;text-align:center;padding:clamp(40px,5vw,64px) 0 clamp(70px,8vw,110px);margin:0}
+.k-head .wave{position:absolute;left:0;right:0;bottom:-1px}
+.k{padding:clamp(40px,5.5vw,72px) 0}
+.k .wrap>div{max-width:780px}
+.k.r .wrap>div{margin-left:auto}
+.k h3{font-size:clamp(23px,2.6vw,30px);margin-bottom:.8em}
+.k h3 b{font-family:var(--sans);font-weight:700}
+.k1{background:var(--k1);color:#fff}.k2{background:var(--k2)}.k3{background:var(--k3);color:#fff}.k4{background:var(--k4)}.k5{background:var(--k5);color:#fff;padding-bottom:clamp(70px,8vw,110px)}
+/* Zitat */
+.quote{background:var(--rose);padding-top:0}
+.quote .wave{margin-bottom:clamp(24px,4vw,56px);background:var(--rose)}
+.quote img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin-bottom:20px}
+.quote blockquote{margin:0;max-width:820px;font-family:var(--serif);font-size:clamp(22px,2.6vw,31px);line-height:1.35}
+.quote cite{display:block;margin-top:18px;font-style:normal;font-size:17px}
+/* Kontakt */
+.contact{text-align:center}
+.contact form{max-width:620px;margin:28px auto 0;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.contact .full{grid-column:1/-1}
+label{display:block;font-size:15px;margin-bottom:6px}
+input,textarea{width:100%;font:16px/1.5 var(--sans);color:var(--ink);background:rgba(0,0,0,.07);border:1px solid transparent;border-radius:8px;padding:11px 13px}
+input:focus,textarea:focus{background:#fff;border-color:var(--olive);outline:none}
+textarea{min-height:140px;resize:vertical}
+.send{grid-column:1/-1;justify-self:center;min-height:46px;padding:10px 30px;border:0;border-radius:8px;background:var(--olive);color:#fff;font:700 17px var(--sans);cursor:pointer}
+.send:disabled{opacity:.6;cursor:wait}
+.hp{position:absolute;left:-9999px}
+.status{grid-column:1/-1;text-align:center;min-height:1.6em;margin:0;font-weight:700}
+.note{grid-column:1/-1;text-align:center;font-size:13px;opacity:.75;margin:0}
+/* Links */
+.links ul{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.links li{font-size:18px}
+/* Footer */
+footer{background:var(--peach);padding:40px 0 34px;font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+footer img{width:64px;border-radius:50%}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+@media(max-width:820px){
+  .intro .grid,.zuv .grid{grid-template-columns:minmax(0,1fr)}
+  .intro figure{position:static;order:-1;max-width:460px}
+  .k.r .wrap>div{margin-left:0}
+}
+@media(max-width:560px){
+  .contact form{grid-template-columns:minmax(0,1fr)}
+  .top img{width:92px}
+  .btn{width:100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top"><a href="./" aria-label="Eff Zeh Confianza, Startseite"><img src="img/logo.png" alt="Eff Zeh Confianza" width="112" height="112"></a></header>
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Vielfältig. Tolerant. Leidenschaftlich.</h1>
+    <p>Ein Fanclub, eine Haltung: Zuversicht statt Hetze, Miteinander statt Ausgrenzung – in der Kurve und darüber hinaus.</p>
+    <div class="btns">
+      <a class="btn" href="#kompass">🌈 Unser Wertekompass</a>
+      <a class="btn" href="https://footballforall.de/">⚽️ FOOTBALLFORALL Kampagne</a>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 85, 420 95, 720 55 S 1200 0, 1440 30 V90 H0Z" fill="#f2f0d9"/></svg>
+</section>
+
+<section class="band intro" id="verein">
+  <div class="wrap grid">
+    <div>
+      <h2>Eff Zeh Confianza</h2>
+      <p>Herzlich willkommen beim <em>Eff Zeh Confianza</em>, dem wahrscheinlich buntesten eigenständigen Fanclub der deutschen Fußball-Nationalmannschaft! Wir sind mehr als nur eine Gruppe von Fußballfans: Wir sind eine lebendige und bunte Gemeinschaft, die für Offenheit, Vielfalt, Menschlichkeit und echte Fußball-Leidenschaft steht.</p>
+      <h3 class="sub">Uns verbindet keine Stadt, sondern eine Haltung.</h3>
+      <p>Gegründet haben wir uns 2023 im Rahmen der neuen eFC-Initiative des DFB, mit Blick auf die Heim-EM 2024. Die EM war unser Startschuss, nicht unser Schlusspfiff: Wir setzen uns dauerhaft für Vielfalt, Toleranz und Völkerverständigung ein; im Stadion und außerhalb. Unser offizieller Sitz ist Berlin, unsere Mitglieder leben aber in ganz Deutschland und darüber hinaus.</p>
+      <h3 class="sub">Fußball ist für alle da – Football for All</h3>
+      <p>Für uns ist Fußball nicht nur ein Sport, sondern ein einzigartiges Bindeglied, das Gesellschaften auf der ganzen Welt zusammenbringt. Wir glauben fest daran, dass die Magie des Fußballs Menschen vereinen und Grenzen überwinden kann. Das ist heute wichtiger denn je!</p>
+      <p>Unsere Haltung zeigen wir auch in der Fankurve. Sinnbild dafür ist unser Vielfalt-Schal, den wir zur Heim-EM 2024 im Rahmen unserer Kampagne <a href="https://footballforall.de/"><strong>„Football for All“</strong></a> ins Leben gerufen haben. Heute ist er unser Erkennungszeichen im Stadion.</p>
+      <p>Alle Gewinne aus dem Schal haben wir an <a href="https://buntkicktgut.org/"><strong>buntkicktgut</strong></a> gespendet, ein tolles Projekt, das Kindern und Jugendlichen aus sozial benachteiligten Stadtteilen und mit internationaler Herkunft regelmäßige Fußballtrainings und Turniere ermöglicht. Auch wir haben schon selbst mit einer Mannschaft am buntkicktgut-Turnier teilgenommen.</p>
+      <h3 class="sub">Laut für unser Team, offen für alle (außer Nazis)</h3>
+      <p>Wenn du dich in unseren Werten wiederfindest, halte beim nächsten Länderspiel Ausschau nach dem Football for All Schal. Du findest uns lautstark auf den Stehplätzen direkt hinter dem Tor. 😉 Komm gern auf ein Gespräch vorbei!</p>
+      <p>Und wenn du Lust hast, Teil des Eff Zeh Confianza zu werden, freuen wir uns auf deine <a href="https://docs.google.com/forms/d/e/1FAIpQLSfo4DM_Yj5MxOWJsw0nCZadPqdNf_xt9a3eq82UZ09YJ0rfzg/viewform"><strong>Mitgliedsanfrage</strong></a>.</p>
+    </div>
+    <figure><img class="photo" src="img/confianza-pin.jpg" alt="Der Confianza-Pin mit Bundesadler und Regenbogenring auf bunten Stoffbahnen" width="900" height="900" loading="lazy"></figure>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" style="background:var(--cream)"><path d="M0 0 C 480 10, 1000 30, 1440 90 V90 H0Z" fill="#d2e4d2"/></svg>
+<section class="band sage zuv" id="zuversicht" style="padding-top:clamp(24px,3vw,40px)">
+  <div class="wrap grid">
+    <div class="pattern"><blockquote>Uns verbindet keine Stadt, sondern eine Haltung.</blockquote></div>
+    <div>
+      <h2>Zuversicht &amp; Toleranz</h2>
+      <p>Angesichts gesellschaftlicher und sozialer Herausforderungen beobachten wir, wie der Tonfall in unserer Gesellschaft und in öffentlichen Debatten rauer, aggressiver und intoleranter wird. Das Ziel unseres Vereins ist es die Faszination Fußball zu nutzen, um in herausfordernden Zeiten ein Zeichen für Zuversicht, Toleranz und Vielfalt zu setzen.</p>
+      <p>Mit unserem Verein wollen wir echte Fußball-Leidenschaft entfachen und ein offenes und tolerantes Miteinander im und außerhalb des Stadions verkörpern und fördern.</p>
+      <p>Unser Handeln richten wir an unserem “<strong>Confianza-Kompass</strong>” aus. Der Kompass stellt unsere Prinzipien und Ideale dar. Er leitet uns bei Entscheidungen und der Organisation von Aktionen.</p>
+    </div>
+  </div>
+</section>
+
+<section class="k-head" id="kompass">
+  <h2>Confianza-Kompass</h2>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 C 300 40, 560 0, 760 0 S 1200 40, 1440 90Z" fill="#56a273"/></svg>
+</section>
+
+<section class="k k1"><div class="wrap"><div>
+  <h3><b>1</b> | Wir strahlen Zuversicht und Optimismus aus</h3>
+  <p>Der Vereinsname "Confianza" bedeutet Zuversicht. Wir möchten diese Zuversicht ausstrahlen, um die deutschen Fußball-Nationalteams zu unterstützen, für eine bunte und leidenschaftliche Kurve zu sorgen und unsere Werte und Grundprinzipien in die Gesellschaft zu tragen.</p>
+  <p>Die Faszination für Fußball hat die Kraft ein Bindeglied zu sein, das Menschen in Gesellschaften vereint und über Grenzen hinweg verbindet. Die Erinnerungen an das Sommermärchen 2006 in Deutschland haben uns gezeigt, wie die Magie des Fußballs eine faszinierende Euphorie und Verbundenheit entfachen kann, die wir wieder aufflammen lassen (wollen). Die Abgrenzung und Erhöhung einzelner Nationen, sowie deren Symbole und Flaggen, die spalten statt verbinden sollen, lehnen wir klar ab.</p>
+  <p>Wir verstehen uns als kritischer Verein, der sich aktiv und kontrovers mit den Herausforderungen unserer Zeit auseinandersetzt. In unserem internen und externen Diskurs ist eine zuversichtliche und optimistische Kommunikation die Grundlage.</p>
+  <p><strong>Unsere Aktionen geben Hoffnung und Zuversicht - in und außerhalb des Stadions!</strong></p>
+</div></div></section>
+
+<section class="k k2 r"><div class="wrap"><div>
+  <h3><b>2</b> | Kein Platz für Faschismus, Hass und Hetze</h3>
+  <p>Viele von uns haben im Ausland erlebt, wie faszinierend das Kennenlernen neuer Menschen und das Erleben neuer Kulturen ist. Diese Erlebnisse und Einflüsse haben uns geprägt und bereichert.</p>
+  <p>Alle Menschen unserer vielfältigen Gesellschaft sollen sich sicher und frei fühlen. Um das zu erreichen, muss sich jede*r einmischen und gegen Rassismus aktiv werden. Denn das beste Mittel gegen Rassismus – das sind wir selbst. Wir müssen das Problem erkennen, es beim Namen nennen und verurteilen. Wir stehen auf, auch wenn es ungemütlich ist und weh tut. Das ist nicht immer leicht. Denn kaum jemand ist völlig frei von rassistischen Vorurteilen. Eine kritische Auseinandersetzung mit der deutschen Vergangenheit ist für uns deshalb zentral.</p>
+  <p><strong>Bei uns gibt es keinen Platz für Antisemitismus, Faschismus, Hass und Hetze.</strong></p>
+</div></div></section>
+
+<section class="k k3"><div class="wrap"><div>
+  <h3><b>3</b> | Vielfalt und Toleranz als Bereicherung für unsere Gesellschaft</h3>
+  <p>Wir stehen für Offenheit und Wertschätzung im Miteinander unabhängig von Alter, ethnischer und sozialer Herkunft, geschlechtlicher Identität, körperlichen und geistigen Fähigkeiten, Religion und sexueller Orientierung. Deswegen setzen wir uns aktiv gegen Diskriminierung und für eine weltoffene Gesellschaft ein.</p>
+  <p>Mit unseren Aktionen wollen wir den kontroversen, sachlichen und respektvollen Austausch und ein tolerantes Zusammenleben fördern - Vielfalt ist eine Bereicherung für jede Gesellschaft.</p>
+</div></div></section>
+
+<section class="k k4 r"><div class="wrap"><div>
+  <h3><b>4</b> | Gegen die Kommerzialisierung des Fußballs</h3>
+  <p>Fußball ist ein Gemeinschafts- und Vereinssport und sollte kein kommerzielles Produkt sein. Fußball gehört den Sportler*innen und den Fans! Wir treten aktiv gegen die zunehmende Profit-Optimierung des Fußballs ein und streben an, dass der Fußball als Quelle der Freude und Begeisterung erlebt wird.</p>
+</div></div></section>
+
+<section class="k k5"><div class="wrap"><div>
+  <h3><b>5</b> | Nachhaltigkeit im Fußball für Mensch und Natur</h3>
+  <p>Damit unsere Lebensgrundlagen erhalten bleiben und auch die nächsten Generationen von einer intakten Umwelt profitieren können, muss auch der Sport ökologische Belastbarkeitsgrenzen anerkennen und respektieren. Menschenrechte sind unantastbar!</p>
+  <p>Die zunehmende Kommerzialisierung des Fußballs (siehe WM in Katar) tritt diese Grundprinzipien mit Füßen. Insbesondere bei Großevents müssen Umwelt-, Klima- und Ressourcenschutz Beachtung finden. Wir fordern die Sportverbände auf nachhaltige Konzepte für Mensch und Natur umzusetzen und sich für den Klimaschutz und Menschenrechte aktiv einzusetzen.</p>
+  <p>Als Fanclub haben wir den Anspruch in puncto Nachhaltigkeit ein Vorbild zu sein. Zum Beispiel bei der Organisation von Events oder der Anreise zu Fußballspielen.</p>
+</div></div></section>
+
+<section class="band quote">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V10 C 1100 80, 600 90, 0 10Z" fill="#0f4e8f"/></svg>
+  <div class="wrap">
+    <img src="img/jonas.jpg" alt="Jonas, Initiator des Eff Zeh Confianza" width="96" height="96">
+    <blockquote>Fußball kann Menschen zusammenbringen; unabhängig von Hautfarbe, Geschlecht oder Herkunft: um gemeinsam zu feiern, zu diskutieren und Spaß zu haben. Dafür stehen wir ein, nicht nur bei einem Turnier, sondern bei jedem Spiel, im Stadion und darüber hinaus.</blockquote>
+    <cite>- Jonas, Eff Zeh Confianza Initiator</cite>
+  </div>
+</section>
+
+<section class="band sage contact" id="kontakt">
+  <div class="wrap">
+    <h2>Fragen?</h2>
+    <p>Lass uns einfach eine Nachricht da. 🙂</p>
+    <form id="form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY">
+      <input type="hidden" name="subject" value="Neue Nachricht über effzeh-confianza.de">
+      <input type="hidden" name="from_name" value="Website Eff Zeh Confianza">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-mail">Email</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+      <div class="full"><label for="f-msg">Nachricht</label><textarea id="f-msg" name="message" required></textarea></div>
+      <button class="send" type="submit">Abschicken</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <p class="note">Mit dem Absenden werden deine Angaben zur Beantwortung deiner Nachricht an uns übermittelt. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    </form>
+  </div>
+</section>
+
+<section class="band links" id="links">
+  <div class="wrap">
+    <h2>Links</h2>
+    <ul>
+      <li>📜 <a href="https://drive.google.com/file/d/1mRZdJt7pADRfhaaZR0FZDsjuFzIMoDCP/view">Vereinssatzung des "Eff Zeh Confianza n.e.V."</a></li>
+      <li>🤝 <a href="https://docs.google.com/forms/d/e/1FAIpQLSfo4DM_Yj5MxOWJsw0nCZadPqdNf_xt9a3eq82UZ09YJ0rfzg/viewform">Mitgliedsanfrage Confianza n.e.V.</a></li>
+      <li>🌈 <a href="https://footballforall.de/">FOOTBALL FOR ALL Kampagne</a></li>
+      <li>📰 <a href="https://goodnews-magazin.de/fussball-fanclub-tolerantes-deutschland/">Mehr Infos zu unseren Beweggründen: Interview Good News Magazine</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo-footer.png" alt="" width="64" height="64">
+    <nav aria-label="Rechtliches">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutzerklärung</a>
+      <a href="privacy-policy.html">Privacy Policy (EN)</a>
+    </nav>
+    <span>© <span id="year">2026</span> Eff Zeh Confianza n.e.V.</span>
+  </div>
+</footer>
+
+<script>
+{
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const form = document.getElementById('form');
+  const status = document.getElementById('status');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) { status.textContent = 'Bitte fülle Name, eine gültige E-Mail und deine Nachricht aus.'; return; }
+    const key = form.access_key.value;
+    if (key === 'WEB3FORMS_ACCESS_KEY') { status.textContent = 'Vorschau: Das Formular wird beim Go-live mit Web3Forms verbunden.'; return; }
+    const btn = form.querySelector('.send');
+    btn.disabled = true; status.textContent = 'Wird gesendet …';
+    try {
+      const res = await fetch(form.action, { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form) });
+      const data = await res.json();
+      if (data.success) { form.reset(); status.textContent = 'Danke! Deine Nachricht ist bei uns angekommen.'; }
+      else { status.textContent = 'Das hat leider nicht geklappt. Schreib uns gern direkt an hallo@effzeh-confianza.de.'; }
+    } catch (err) {
+      status.textContent = 'Das hat leider nicht geklappt. Schreib uns gern direkt an hallo@effzeh-confianza.de.';
+    } finally { btn.disabled = false; }
+  });
+}
+</script>
+</body>
+</html>
